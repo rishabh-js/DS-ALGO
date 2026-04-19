@@ -1,0 +1,10 @@
+Heap data structures implements two data structures one is heap sort
+and other one is priority queues.
+
+Priority queues are queues which happens to have add, extractMax, Max,
+and increaseKey methods
+
+analogously, for min priority queues it will have add, extractMin, min, and 
+deacreaseKey methods.
+
+Heap, I mean maxHeap, will have methods of buildMaxHeap and maxHeapify methods
